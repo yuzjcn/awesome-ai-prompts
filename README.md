@@ -2,7 +2,7 @@
 
 # ✨ Awesome AI Prompts · AI 提示词精选库
 
-[![Prompts](https://img.shields.io/badge/Prompts-1074-ec4899?style=for-the-badge)](./data/prompts.json) [![Own](https://img.shields.io/badge/自有原创-116-0ea5e9?style=for-the-badge)](./data/prompts.json) [![Collected](https://img.shields.io/badge/收集导航-958-f59e0b?style=for-the-badge)](./data/prompts.json) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Prompts](https://img.shields.io/badge/Prompts-1105-ec4899?style=for-the-badge)](./data/prompts.json) [![Own](https://img.shields.io/badge/自有原创-116-0ea5e9?style=for-the-badge)](./data/prompts.json) [![Collected](https://img.shields.io/badge/收集导航-989-f59e0b?style=for-the-badge)](./data/prompts.json) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 持续收集的 AI 图片 / 视频提示词库：自有原创 + 全网优质提示词导航。<br/>**点任意封面图，跳原帖看原片。** 每周采集更新。
 
